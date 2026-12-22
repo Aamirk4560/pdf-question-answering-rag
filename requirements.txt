@@ -1,0 +1,7 @@
+faiss-cpu>=1.9
+groq>=0.13
+numpy>=1.26
+pypdf>=5.0
+python-dotenv>=1.0
+sentence-transformers>=3.3
+streamlit>=1.41
